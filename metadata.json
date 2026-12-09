@@ -1,0 +1,10 @@
+{
+  "name": "Remix سوفت ريسيفر - تحديثات وملفات قنوات",
+  "description": "تطبيق أندرويد ذكي للتعرف على نسخة وجهاز الريسيفر بالكتابة أو الكاميرا وإيجاد أحدث سوفت وير وملف قنوات على الإنترنت.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
